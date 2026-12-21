@@ -1,0 +1,4 @@
+,Predicted Normal,Predicted Suspect,Predicted Pathological
+Actual Normal,321,8,1
+Actual Suspect,9,47,2
+Actual Pathological,0,1,34

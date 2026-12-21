@@ -1,0 +1,5 @@
+Model,Best Parameters,Best CV Macro F1
+Logistic Regression,{'model__C': 0.1},0.7805
+Decision Tree,"{'max_depth': None, 'min_samples_leaf': 1, 'min_samples_split': 2}",0.8614
+Random Forest,"{'max_depth': None, 'min_samples_leaf': 1, 'n_estimators': 300}",0.8926
+SVM,"{'model__C': 10, 'model__gamma': 'scale', 'model__kernel': 'rbf'}",0.8489
