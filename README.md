@@ -88,7 +88,7 @@ The Streamlit application allows users to:
 Clone the repository:
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/katparashivam-dotexe/Fetal-Health-Assessment.git
 cd Fetal_Health_Assessment
 ```
 
